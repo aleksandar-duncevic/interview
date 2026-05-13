@@ -1,0 +1,15 @@
+Pitanja sa intervjua
+Mapiranje Rekorda u javascriptu?
+Kako prepoznajemo usera u requestu ?
+
+Pitanja sa intervjua
+Napisati rekurzivnu funkciju
+Server-klijent arhitektura
+
+Pitanja sa intervjua
+Typescript - razlika između type/interface, bilo je još pitanja ali ih se ne sećam
+Javascript - Promises, scope, deklarisanje varijabli, Events, then keyword, operatori, interpolacija, DOM, Critical rendering path steps, First contentfull paint, Web workers, Fetch API, Canvas API, Offscreen Canvas, ES6, decorators (@log), Local forage vs. Local storage, JS datatypes
+React - hooks
+SQL - tipovi relacija
+Principi OOP, Design patterns
+CSS - media query, pseudo klase, position, selektori
