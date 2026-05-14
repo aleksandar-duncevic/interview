@@ -1,0 +1,61 @@
+“Tell me about yourself.” → Skip your life story. Instead, craft a 30-second pitch: where you started, key skills, and why this role is your next big move.
+
+I'm currently finishing my Software Engineering studies while working as a lead electrical technician in an industrial environment.
+For the past 13 years I am working in Zelezara Smederevo, 
+where I developed strong analytical and problem-solving skills through working with complex technical and PLC systems.
+What I enjoy most is understanding how systems work, solving problems, and building reliable solutions.
+I'm now looking for an opportunity to grow further in a professional software development environment.
+
+
+“Why do you want this job?” → Research the company deeply. Show how their mission aligns with your expertise.
+
+I'm interested in this opportunity because EPAM has a strong reputation for engineering culture, learning, and workin with modern technologies, 
+and I think that's the right environment for someone getting into professional software development.
+
+
+“What’s your greatest strength?” → Match your strengths to the role. Be specific and back it up with a quick example.
+
+I'd say my biggest strength is analytical problem-solving and persistence when working through complex issues.
+In my current role, I work with industrial PLC systems and troubleshooting technical failures, where it's important to stay calm, analyze the logic step by step, and identify the root cause under pressure.
+I found that the same mindset translates very well into software development, especially when debugging applications or solving unexpected issues.
+one thing I really enjoy is taking something that isn't working, understanding why, and finding a reliable solution.
+
+
+“Tell me about a mistake you’ve made.” → Own it, but focus on what you learned and how you turned it into a win.
+
+One mistake I made earlier was trying to solve every problem completely on my own for too long before asking for input from others.
+I was used to independetly troubleshooting issues, and sometimes I carried that mindset too far. I realized that collaboration and asking the right questions earlier can save a lot of time and lead to better solutions.
+Since then, I've become much more comfortable discussing problems with others, and I'm treating collaboration as part of problem-solving process rather than a sign of weakness.
+
+
+“How do you lead or inspire others?” → Leadership = empathy + action. Share a moment where your team succeeded because of your guidance.
+
+I think leadership is mostly about communication and staying calm in diddicult situations. In my current role, there are situations where technical problems need to be solved quickly because system downtime affects production, and in those moments I try to help the team stay focused and organized instead of creating additional pressure.
+
+
+“Can you multitask?” → Demonstrate how you prioritize and deliver results—even in chaos.
+
+
+“How do you handle challenging situations?” → Share a story where you thrived under pressure and found solutions.
+
+
+“Tell me about a goal you’ve achieved.” → Be specific. Think SMART goals and results that tie to the role.
+
+
+“How do you handle conflict?” → Focus on collaboration, communication, and problem-solving.
+
+“What’s your biggest weakness?” → Be honest but show growth. Bonus points if you frame it as a continuous improvement story.
+
+One thing I've been working on is balancing thoroughness with efficiency. I naturally like to fully understand how things work and sometimes I can spend too much time analyzing details or refining solutions.
+Over time, especially while learning software development and working on projects, I realized it's important to balance quality with practicality and deadlines. I've improved by prioritizing tasks better and focusing first on delivering a solid working solution before optimizing further.
+
+
+“Do you have any questions for us?” → Always ask! Great options: “What challenges is your team facing?” or “What does success look like for this role?”
+
+How closely does the specialization phase reflect real project workflows and collaboration inside EPAM teams?
+What technologies or practices are especially important for candidates who continue into frontend specialization?
+
+“Anything else to add?” → End with a strong summary. Reiterate your enthusiasm, skills, and why you’re the perfect fit.
+
+I'd just add that even though I am transitioning into software engineering, I bring a lot of real-world technical experience, responsibility and discipline.
+I'm very motivated to keep learning and growing in professional development environment.
